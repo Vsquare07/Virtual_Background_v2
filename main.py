@@ -37,7 +37,7 @@ while True:
         mask_3d = cv2.merge([mask, mask, mask]) # For the human
         mask_inv_3d = cv2.bitwise_not(mask_3d) # For the background
 
-        # Blur and Combine
+        # Combine
         background_img = cv2.imread("background.jpg")
         background = np.array(background_img, np.uint8)
         background = cv2.resize(background_img, mask_3d.shape[:2][::-1])
